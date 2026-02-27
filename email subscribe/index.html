@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Email Subscribe Card</title>
+  </head>
+  <body class="flex items-center justify-center h-screen bg-zinc-700">
+    <div
+      class="max-w-xl flex flex-col md:flex-row p-2.5 md:justify-between shadow-2xl gap-4 bg-zinc-800 rounded-xl"
+    >
+      <img
+        src="./images/image1.jpg "
+        class="md:w-36 h-56 w-full object-fit md:object-cover rounded-t-xl md:rounded-t-none md:rounded-l-xl transform md:hover:scale-105 duration-200"
+        alt=""
+      />
+      <div
+        class="flex flex-col justify-center items-center md:items-stretch gap-4"
+      >
+        <h1
+          class="font-serif font-medium text-lg/tight md:text-xl text-white text-center md:text-left"
+        >
+          Get diet and fitness tips in your inbox
+        </h1>
+        <h2
+          class="text-xs text-center md:text-sm text-white tracking-wide md:text-left"
+        >
+          Eat better and excercise better. Sign up for diet&fitness newsletter
+        </h2>
+        <div
+          class="flex flex-col self-stretch justify-self-start md:flex-row gap-2"
+        >
+          <input
+            type="email"
+            placeholder="Enter your email address"
+            name=""
+            id=""
+            class="appearance-none bg-zinc-800 border border-gray-600 placeholder:text-gray-400 placeholder:text-3xs placeholder:text-center rounded-md px-2.5 py-1.5 md:w-3/5 focus:outline-none focus:ring-2 focus:ring-lime-400 text-white text-xs h-10"
+          />
+          <button
+            type="submit"
+            class="bg-lime-400 hover:bg-lime-400/80 transform active:translate-y-1.5 duration-200 text-xs px-3 py-1.5 rounded-md h-10 mb-3 md:mb-0 hover:text-white"
+          >
+            Subscribe
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
